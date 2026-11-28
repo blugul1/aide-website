@@ -101,6 +101,19 @@ nav.scrolled .nav-links{gap:14px}
 .stat+.stat{border-inline-start:1px solid var(--line)}
 .stat b{display:block;font-size:24px}
 .stat span{font-size:12px;color:var(--muted)}
+/* About stats as floating cards (owner 2026-11-29): bigger numbers, staggered rise, gentle float */
+.stats-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:46px;border:0;background:none;overflow:visible}
+.stats-cards .stat{position:relative;padding:30px 12px 26px;text-align:center;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:0 18px 40px rgba(0,0,0,.35);animation:statFloat 5.5s ease-in-out infinite alternate}
+.stats-cards .stat:nth-child(2){animation-delay:.5s}
+.stats-cards .stat:nth-child(3){animation-delay:1s}
+.stats-cards .stat:nth-child(4){animation-delay:1.5s}
+.stats-cards .stat:nth-child(5){animation-delay:2s}
+.stats-cards .stat::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--sea);margin:0 auto 16px}
+.stats-cards .stat b{display:block;font-size:42px;font-weight:800;line-height:1;color:#fff}
+.stats-cards .stat span{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+body.loc-ur .stats-cards .stat span,body.loc-ar .stats-cards .stat span{font-size:14px}
+@keyframes statFloat{from{translate:0 0}to{translate:0 -8px}}
+@media (max-width:700px){.stats-cards{grid-template-columns:repeat(2,1fr)}.stats-cards .stat:nth-child(5){grid-column:1/-1}}
 /* hero stage — revolving 3D picture ring */
 .stage{perspective:1400px;position:relative;height:520px;z-index:2;touch-action:pan-y}
 .orbit{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
@@ -1261,8 +1274,8 @@ body.loc-ur [lang="en"] h1,body.loc-ur [lang="en"] h2,body.loc-ur [lang="en"] h3
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="stats rv"><div class="stat"><b>300+</b><span>ورشة قادها</span></div><div class="stat"><b>700+</b><span>ساعة توجيه</span></div><div class="stat"><b>15</b><span>عامًا من الممارسة</span></div><div class="stat"><b>15</b><span>دولة</span></div><div class="stat"><b>5</b><span>لغات</span></div></div>
+<section style="padding:48px 0"><div class="wrap">
+  <div class="stats stats-cards"><div class="stat rv" style="transition-delay:.05s"><b>300+</b><span>ورشة قادها</span></div><div class="stat rv" style="transition-delay:.15s"><b>700+</b><span>ساعة توجيه</span></div><div class="stat rv" style="transition-delay:.25s"><b>15</b><span>عامًا من الممارسة</span></div><div class="stat rv" style="transition-delay:.35s"><b>15</b><span>دولة</span></div><div class="stat rv" style="transition-delay:.45s"><b>5</b><span>لغات</span></div></div>
 </div></section>
 
 <section><div class="wrap">
