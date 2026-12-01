@@ -941,6 +941,8 @@ body.loc-ur .bk-sec-lead{line-height:2.05}
 .bk-bundle-feat{grid-column:1/-1;border-color:rgba(201,162,39,.5)}
 .bk-bundle h3{font-size:20px;line-height:1.6}
 body.loc-ur .bk-bundle h3{line-height:1.95}
+.bk-bundle h3 a,.bk-card h3 a{color:inherit;text-decoration:none}
+.bk-bundle h3 a:hover,.bk-card h3 a:hover{color:var(--sea)}
 .bk-bundle-count{color:var(--bronze);font-size:13.5px;font-weight:700;margin-top:2px}
 .bk-bundle-titles{margin-top:10px;font-size:14px;color:var(--muted)}
 .bk-bundle-titles summary{cursor:pointer;color:var(--sea-hi);font-size:13.5px}
@@ -1141,6 +1143,58 @@ body.loc-ur [lang="en"] h1,body.loc-ur [lang="en"] h2,body.loc-ur [lang="en"] h3
   .alogo, .alogo * { animation: none !important; transition: none !important; }
   .alogo .alogo-shimmer, .alogo .alogo-glint { opacity: 0; }
 }
+
+/* ===== per-book sales pages (book-N.html) ===== */
+.bp-hero{padding-top:138px}
+.bp-crumb{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.bp-crumb a{color:var(--sea2);text-decoration:none}
+.bp-crumb a:hover{text-decoration:underline}
+.bp-hero-grid{display:grid;grid-template-columns:1.55fr .85fr;gap:38px;align-items:start}
+.bp-problem{font-size:clamp(20px,2.5vw,27px);font-weight:700;line-height:1.55;color:var(--ink);border-inline-start:3px solid var(--bronze);padding-inline-start:18px;margin:16px 0 20px;max-width:34ch}
+body.loc-ur .bp-problem,body.loc-ar .bp-problem{line-height:2.05}
+.bp-hero h1{font-size:clamp(32px,4.4vw,50px)}
+.bp-promise{color:var(--sea-hi);font-size:18px;font-weight:600;line-height:1.7;margin-top:10px;max-width:46ch}
+body.loc-ur .bp-promise,body.loc-ar .bp-promise{line-height:2.05}
+.bp-hero .chips{margin-top:18px}
+.bp-buy{margin-top:22px;border:1px solid var(--line);border-radius:18px;padding:20px 22px;background:linear-gradient(180deg,rgba(21,42,82,.5),rgba(10,26,59,.3));max-width:560px}
+.bp-buy .bk-price{margin-top:0;font-size:18px}
+.bp-includes{color:var(--muted);font-size:14px;line-height:1.75;margin-top:8px}
+body.loc-ur .bp-includes,body.loc-ar .bp-includes{line-height:2}
+.bp-digital{color:var(--muted);font-size:13px;margin-top:12px;line-height:1.7}
+.bp-hero-cover{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 28px 60px rgba(0,0,0,.5),0 4px 14px rgba(0,0,0,.35);aspect-ratio:7/10;background:var(--navy2);max-width:340px;justify-self:end;width:100%}
+.bp-hero-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,.13),transparent 34%);pointer-events:none}
+.bp-hero-cover img{width:100%;height:100%;object-fit:cover}
+.bp-founder{display:flex;gap:18px;align-items:center;margin-top:34px;padding:18px 20px;border:1px solid var(--glass-brd);border-radius:16px;background:var(--glass);max-width:760px}
+.bp-founder img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--bronze)}
+.bp-founder b{font-size:18px;display:block}
+.bp-founder span{color:var(--bronze);font-size:13.5px;font-weight:700;display:block;margin-top:2px}
+.bp-founder p{color:var(--muted);font-size:14.5px;line-height:1.75;margin-top:6px}
+body.loc-ur .bp-founder p,body.loc-ar .bp-founder p{line-height:2}
+.bp-who{color:var(--muted);font-size:17px;line-height:1.85;max-width:64ch}
+body.loc-ur .bp-who,body.loc-ar .bp-who{line-height:2.1}
+.bp-steps{list-style:none;counter-reset:bps;display:grid;gap:14px;max-width:720px}
+.bp-steps li{counter-increment:bps;display:flex;gap:16px;align-items:flex-start;border:1px solid var(--glass-brd);border-radius:14px;padding:16px 18px;background:var(--glass)}
+.bp-steps li::before{content:counter(bps);flex:none;width:34px;height:34px;border-radius:50%;background:var(--sea);color:#04160F;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.bp-steps b{display:block;font-size:16.5px}
+.bp-steps p{color:var(--muted);font-size:14.5px;line-height:1.75;margin-top:4px}
+body.loc-ur .bp-steps p,body.loc-ar .bp-steps p{line-height:2}
+.bp-ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.bp-rung{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(10,26,59,.45);position:relative}
+.bp-rung.here{border-color:var(--sea);background:linear-gradient(180deg,rgba(61,171,148,.14),rgba(10,26,59,.35))}
+.bp-rung-k{position:absolute;top:14px;inset-inline-end:16px;color:var(--bronze);font-weight:800;font-size:22px;opacity:.55}
+.bp-rung h3{font-size:17px;line-height:1.5;margin-bottom:8px;padding-inline-end:28px}
+body.loc-ur .bp-rung h3,body.loc-ar .bp-rung h3{line-height:1.95}
+.bp-rung p{color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:12px}
+body.loc-ur .bp-rung p,body.loc-ar .bp-rung p{line-height:2}
+.bp-rung a{color:var(--sea2);font-weight:700;font-size:14px;text-decoration:none}
+.bp-rung a:hover{text-decoration:underline}
+.bp-here{color:var(--sea-hi);font-weight:700;font-size:14px}
+.bp-bundle-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:26px;border:1px solid rgba(201,162,39,.5);border-radius:16px;padding:20px 22px;background:var(--glass)}
+.bp-bundle-cta h3{font-size:19px;line-height:1.6}
+body.loc-ur .bp-bundle-cta h3,body.loc-ar .bp-bundle-cta h3{line-height:1.95}
+.bp-bundle-cta .bk-price{margin-top:6px}
+@media(max-width:960px){.bp-hero-grid{grid-template-columns:1fr}.bp-hero-cover{justify-self:start;max-width:260px}.bp-ladder{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.bp-ladder{grid-template-columns:1fr}.bp-founder{flex-direction:column;text-align:center}.bp-hero{padding-top:118px}}
 
 /* INTEREST (owner 2026-11-23) — "I'm interested" programme waitlist modal. Prefix int- (zero collisions, verified 2026-11-23). */
 .int-overlay{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(4,10,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
@@ -1642,35 +1696,53 @@ document.body.classList.add('ready');
     if(el.getAttribute('data-fmt')==='sentence'){
       var loc=el.getAttribute('data-loc')||'ur';
       el.textContent=SENT[loc][PHASE](r,o);
-    } else if(PHASE==='pre'){
-      el.innerHTML='<b>'+fmt(r)+' روپے</b> <span>افتتاحی قیمت 14 نومبر سے: '+fmt(o)+' روپے</span>';
-    } else if(PHASE==='open'){
-      el.innerHTML='<b>'+fmt(o)+' روپے</b> <s>'+fmt(r)+' روپے</s> <span>افتتاحی قیمت — 31 دسمبر 2026 تک</span>';
     } else {
-      el.innerHTML='<b>'+fmt(r)+' روپے</b>';
+      var L2=el.getAttribute('data-loc')||'ur';
+      var cur=L2==='en'?function(v){return 'Rs '+fmt(v);}:function(v){return fmt(v)+(L2==='ar'?' روبية':' روپے');};
+      var openLbl=L2==='en'?'Opening price — until 31 December 2026':(L2==='ar'?'سعر الافتتاح — حتى 31 ديسمبر 2026':'افتتاحی قیمت — 31 دسمبر 2026 تک');
+      var preLbl=L2==='en'?'Opening price from 14 November: ':(L2==='ar'?'سعر الافتتاح ابتداءً من 14 نوفمبر: ':'افتتاحی قیمت 14 نومبر سے: ');
+      if(PHASE==='pre') el.innerHTML='<b>'+cur(r)+'</b> <span>'+preLbl+cur(o)+'</span>';
+      else if(PHASE==='open') el.innerHTML='<b>'+cur(o)+'</b> <s>'+cur(r)+'</s> <span>'+openLbl+'</span>';
+      else el.innerHTML='<b>'+cur(r)+'</b>';
     }
   });
+  var BND={
+    ur:{per:function(v){return 'تقریباً <b>'+fmt(v)+' روپے</b> فی کتاب';},
+        sumsOpen:function(iv,r,o){return 'انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · مجموعے کی قیمت: '+fmt(r)+' روپے · افتتاحی بچت: '+fmt(iv-o)+' روپے';},
+        sumsPre:function(iv,r){return 'انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · مجموعے کی قیمت: '+fmt(r)+' روپے · بچت: '+fmt(iv-r)+' روپے';},
+        sumsPost:function(iv,r){return 'انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · بچت: '+fmt(iv-r)+' روپے';},
+        prPre:function(r,o){return '<b>'+fmt(r)+' روپے</b> <span>افتتاحی قیمت 14 نومبر سے: '+fmt(o)+' روپے</span>';},
+        prOpen:function(o){return '<b>'+fmt(o)+' روپے</b> <span>افتتاحی قیمت — 31 دسمبر 2026 تک</span>';},
+        prPost:function(r){return '<b>'+fmt(r)+' روپے</b>';}},
+    en:{per:function(v){return 'About <b>Rs '+fmt(v)+'</b> per book';},
+        sumsOpen:function(iv,r,o){return 'Bought singly: <s>Rs '+fmt(iv)+'</s> · Bundle price: Rs '+fmt(r)+' · Opening saving: Rs '+fmt(iv-o);},
+        sumsPre:function(iv,r){return 'Bought singly: <s>Rs '+fmt(iv)+'</s> · Bundle price: Rs '+fmt(r)+' · Saving: Rs '+fmt(iv-r);},
+        sumsPost:function(iv,r){return 'Bought singly: <s>Rs '+fmt(iv)+'</s> · Saving: Rs '+fmt(iv-r);},
+        prPre:function(r,o){return '<b>Rs '+fmt(r)+'</b> <span>Opening price from 14 November: Rs '+fmt(o)+'</span>';},
+        prOpen:function(o){return '<b>Rs '+fmt(o)+'</b> <span>Opening price — until 31 December 2026</span>';},
+        prPost:function(r){return '<b>Rs '+fmt(r)+'</b>';}},
+    ar:{per:function(v){return 'نحو <b>'+fmt(v)+' روبية</b> لكل كتاب';},
+        sumsOpen:function(iv,r,o){return 'منفردة: <s>'+fmt(iv)+' روبية</s> · سعر الحزمة: '+fmt(r)+' روبية · توفير الافتتاح: '+fmt(iv-o)+' روبية';},
+        sumsPre:function(iv,r){return 'منفردة: <s>'+fmt(iv)+' روبية</s> · سعر الحزمة: '+fmt(r)+' روبية · التوفير: '+fmt(iv-r)+' روبية';},
+        sumsPost:function(iv,r){return 'منفردة: <s>'+fmt(iv)+' روبية</s> · التوفير: '+fmt(iv-r)+' روبية';},
+        prPre:function(r,o){return '<b>'+fmt(r)+' روبية</b> <span>سعر الافتتاح ابتداءً من 14 نوفمبر: '+fmt(o)+' روبية</span>';},
+        prOpen:function(o){return '<b>'+fmt(o)+' روبية</b> <span>سعر الافتتاح — حتى 31 ديسمبر 2026</span>';},
+        prPost:function(r){return '<b>'+fmt(r)+' روبية</b>';}}
+  };
   document.querySelectorAll('.js-bundle').forEach(function(w){
     var iv=+w.getAttribute('data-indiv'), r=+w.getAttribute('data-regular'), o=+w.getAttribute('data-opening');
+    var L=BND[w.getAttribute('data-loc')||'ur']||BND.ur;
     var sums=w.querySelector('.bk-bundle-sums'), pr=w.querySelector('.bk-bundle-price'), pb=w.querySelector('.bk-perbook'), ct=+w.getAttribute('data-count')||0;
-    if(pb&&ct>0){
-      var active=PHASE==='open'?o:r;
-      pb.innerHTML='تقریباً <b>'+fmt(Math.round(active/ct))+' روپے</b> فی کتاب';
-    }
-    if(sums){
-      if(PHASE==='open') sums.innerHTML='انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · مجموعے کی قیمت: '+fmt(r)+' روپے · افتتاحی بچت: '+fmt(iv-o)+' روپے';
-      else if(PHASE==='pre') sums.innerHTML='انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · مجموعے کی قیمت: '+fmt(r)+' روپے · بچت: '+fmt(iv-r)+' روپے';
-      else sums.innerHTML='انفرادی مجموعہ: <s>'+fmt(iv)+' روپے</s> · بچت: '+fmt(iv-r)+' روپے';
-    }
-    if(pr){
-      if(PHASE==='pre') pr.innerHTML='<b>'+fmt(r)+' روپے</b> <span>افتتاحی قیمت 14 نومبر سے: '+fmt(o)+' روپے</span>';
-      else if(PHASE==='open') pr.innerHTML='<b>'+fmt(o)+' روپے</b> <span>افتتاحی قیمت — 31 دسمبر 2026 تک</span>';
-      else pr.innerHTML='<b>'+fmt(r)+' روپے</b>';
-    }
+    if(pb&&ct>0){var active=PHASE==='open'?o:r; pb.innerHTML=L.per(Math.round(active/ct));}
+    if(sums){ sums.innerHTML = PHASE==='open'?L.sumsOpen(iv,r,o):(PHASE==='pre'?L.sumsPre(iv,r):L.sumsPost(iv,r)); }
+    if(pr){ pr.innerHTML = PHASE==='pre'?L.prPre(r,o):(PHASE==='open'?L.prOpen(o):L.prPost(r)); }
   });
   document.querySelectorAll('.js-hint').forEach(function(el){
     var r=+el.getAttribute('data-regular'), o=+el.getAttribute('data-opening');
-    el.textContent=el.getAttribute('data-pre')+fmt(PHASE==='open'?o:r)+' روپے';
+    var L3=el.getAttribute('data-loc')||'ur';
+    var suf=L3==='en'?'':(L3==='ar'?' روبية':' روپے');
+    var pre=L3==='en'?'Rs ':'';
+    el.textContent=el.getAttribute('data-pre')+pre+fmt(PHASE==='open'?o:r)+suf;
   });
   function waHref(kind,title,r,o){
     var price=PHASE==='open'?o:r, label=PHASE==='open'?'افتتاحی قیمت':'قیمت';
