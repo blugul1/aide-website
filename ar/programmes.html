@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>البرامج — AIDE</title>
-<meta name="description" content="برامج AIDE الستة المميزة — القيادة والعادات والمبيعات والتدريس والبيت وتصميم حياة الشباب — عبر الإنترنت وفي الموقع، للأفراد والفرق والمدارس.">
+<meta name="description" content="برامج AIDE الستة عشر — القيادة النبوية والعادات والمبيعات والتدريس والبيت والشباب والقرار والمال والمرأة والزواج وغيرها — عبر الإنترنت وفي الموقع.">
 <link rel="icon" type="image/png" href="../aide-logo.png">
 <link rel="canonical" href="https://imranaslam.pk/ar/programmes.html">
 <link rel="alternate" hreflang="en" href="https://imranaslam.pk/programmes.html">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="https://imranaslam.pk/programmes.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="البرامج — AIDE">
-<meta property="og:description" content="برامج AIDE الستة المميزة — القيادة والعادات والمبيعات والتدريس والبيت وتصميم حياة الشباب — عبر الإنترنت وفي الموقع، للأفراد والفرق والمدارس.">
+<meta property="og:description" content="برامج AIDE الستة عشر — القيادة النبوية والعادات والمبيعات والتدريس والبيت والشباب والقرار والمال والمرأة والزواج وغيرها — عبر الإنترنت وفي الموقع.">
 <meta property="og:url" content="https://imranaslam.pk/ar/programmes.html">
 <meta property="og:image" content="https://imranaslam.pk/og-cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -1196,6 +1196,44 @@ body.loc-ur .bp-bundle-cta h3,body.loc-ar .bp-bundle-cta h3{line-height:1.95}
 @media(max-width:960px){.bp-hero-grid{grid-template-columns:1fr}.bp-hero-cover{justify-self:start;max-width:260px}.bp-ladder{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.bp-ladder{grid-template-columns:1fr}.bp-founder{flex-direction:column;text-align:center}.bp-hero{padding-top:118px}}
 
+/* ===== Floating liquid glass programme cards (2 Dec 2026) ===== */
+section:has(> .wrap > .prog){position:relative;overflow:hidden}
+section:has(> .wrap > .prog)::before{content:"";position:absolute;top:-120px;inset-inline-start:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(61,171,148,.28),rgba(61,171,148,0) 65%);filter:blur(30px);pointer-events:none}
+section:has(> .wrap > .prog)::after{content:"";position:absolute;bottom:-160px;inset-inline-end:-60px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.20),rgba(201,162,39,0) 65%);filter:blur(34px);pointer-events:none}
+section:has(> .wrap > .prog) > .wrap{position:relative;z-index:1}
+.wrap:has(> .prog){display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+@media(max-width:900px){.wrap:has(> .prog){grid-template-columns:1fr}}
+.prog{position:relative;overflow:hidden;margin-bottom:0;border-radius:28px;padding:32px 30px 28px;
+ background:linear-gradient(155deg,rgba(255,255,255,.10),rgba(255,255,255,.03) 45%,rgba(61,171,148,.07));
+ -webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);
+ border:1px solid rgba(255,255,255,.16);
+ box-shadow:0 24px 50px rgba(2,10,28,.45),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -18px 34px rgba(255,255,255,.04);
+ animation:liqFloat 7.5s ease-in-out infinite alternate;transition:box-shadow .45s ease,border-color .45s ease}
+.prog::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+ background:radial-gradient(420px 200px at 18% -10%,rgba(255,255,255,.20),rgba(255,255,255,0) 60%),radial-gradient(360px 220px at 92% 112%,rgba(61,171,148,.20),rgba(61,171,148,0) 62%)}
+.prog::after{content:"";position:absolute;top:-60%;bottom:-60%;width:34%;inset-inline-start:-45%;pointer-events:none;transform:rotate(14deg);
+ background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.14),rgba(255,255,255,0));transition:inset-inline-start .8s ease}
+.prog:hover{border-color:rgba(127,216,190,.55);box-shadow:0 34px 70px rgba(2,10,28,.55),0 0 0 1px rgba(127,216,190,.25),0 18px 44px rgba(61,171,148,.22),inset 0 1px 0 rgba(255,255,255,.3)}
+.prog:hover::after{inset-inline-start:115%}
+.prog:nth-child(2n){animation-delay:-2.4s;animation-duration:8.6s}
+.prog:nth-child(3n){animation-delay:-4.1s}
+.prog:nth-child(4n)::before{background:radial-gradient(420px 200px at 18% -10%,rgba(255,255,255,.18),rgba(255,255,255,0) 60%),radial-gradient(360px 220px at 92% 112%,rgba(201,162,39,.20),rgba(201,162,39,0) 62%)}
+.prog:nth-child(5n)::before{background:radial-gradient(420px 200px at 18% -10%,rgba(255,255,255,.18),rgba(255,255,255,0) 60%),radial-gradient(360px 220px at 92% 112%,rgba(91,141,201,.22),rgba(91,141,201,0) 62%)}
+@keyframes liqFloat{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
+.prog .row{position:relative;z-index:1;display:flex;flex-direction:column;gap:18px}
+.prog .side{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.prog .side .btn{margin-top:0!important}
+.prog .fmt{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid rgba(127,216,190,.45);background:rgba(61,171,148,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.prog h2{margin-top:12px}
+.prog ul li{margin-bottom:4px}
+/* detail pages: liquid fact box + module chips */
+.fact-box{border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03) 50%,rgba(61,171,148,.08));-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 50px rgba(2,10,28,.45),inset 0 1px 0 rgba(255,255,255,.22);animation:liqFloat 9s ease-in-out infinite alternate}
+.mod-grid li{border-radius:16px;background:linear-gradient(150deg,rgba(255,255,255,.08),rgba(255,255,255,.02));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 24px rgba(2,10,28,.30);transition:transform .35s ease,border-color .35s ease}
+.mod-grid li:hover{transform:translateY(-3px);border-color:rgba(127,216,190,.5)}
+.note{border-radius:20px;background:linear-gradient(150deg,rgba(201,162,39,.14),rgba(201,162,39,.04));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(201,162,39,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.16)}
+.notfor{border-radius:20px;background:linear-gradient(150deg,rgba(255,255,255,.06),rgba(255,255,255,.015));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12)}
+@media(prefers-reduced-motion:reduce){.prog,.fact-box{animation:none}.prog::after{display:none}.mod-grid li{transition:none}}
+
 /* INTEREST (owner 2026-11-23) — "I'm interested" programme waitlist modal. Prefix int- (zero collisions, verified 2026-11-23). */
 .int-overlay{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(4,10,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .int-overlay.int-open{display:flex}
@@ -1220,6 +1258,23 @@ html[lang="ur"] .int-field label,html[lang="ar"] .int-field label{letter-spacing
 .int-close-btn{padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#F2F5F7;font:inherit;font-size:15px;cursor:pointer}
 .int-x{position:absolute;top:14px;inset-inline-end:14px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#F2F5F7;font-size:18px;line-height:1;cursor:pointer}
 @media (max-width:560px){.int-card{padding:22px 18px 18px}.int-actions{flex-direction:column}.int-submit,.int-close-btn{width:100%}}
+
+/* Inline lead form (owner 2026-12-02): email + phone in place of schedule */
+.lead-form{display:flex;flex-direction:column;gap:12px;margin-top:14px;text-align:start}
+.lead-form .lf-field{display:flex;flex-direction:column;gap:6px}
+.lead-form label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+html[lang="ur"] .lead-form label,html[lang="ar"] .lead-form label{letter-spacing:0;text-transform:none;font-size:15px}
+.lead-form input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.20);background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:inherit;font:inherit;font-size:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.lead-form input::placeholder{opacity:.55}
+.lead-form input:focus{outline:none;border-color:rgba(127,216,190,.7);box-shadow:0 0 0 3px rgba(61,171,148,.25),inset 0 1px 0 rgba(255,255,255,.18)}
+.lead-form .lf-submit{width:100%;justify-content:center}
+.lead-form .lf-note{margin:2px 0 0;font-size:14.5px;line-height:1.7;opacity:.88;text-align:center}
+html[lang="ur"] .lead-form .lf-note{font-size:16px}
+.lead-form .lf-msg{display:none;margin:0;padding:10px 12px;border-radius:12px;font-size:14.5px;line-height:1.6;background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.4)}
+.lead-form .lf-msg.lf-show{display:block}
+.lead-form .lf-msg.lf-ok{background:rgba(61,171,148,.16);border-color:rgba(61,171,148,.5)}
+.pd-lead-card{max-width:460px;margin:22px auto 0;padding:26px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03) 50%,rgba(61,171,148,.08));-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 50px rgba(2,10,28,.45),inset 0 1px 0 rgba(255,255,255,.22)}
+.pd-lead-card .lead-form{margin-top:0}
 
 </style>
 </head>
@@ -1275,36 +1330,76 @@ html[lang="ur"] .int-field label,html[lang="ar"] .int-field label{letter-spacing
 <main>
 <section class="page-hero"><div class="wrap">
   <span class="eyebrow rv">البرامج</span>
-  <h1 class="rv">ستة طرق للدخول.</h1>
-  <p class="lead rv">برامج مميزة مبنية على ممارسة حقيقية، لا على نظريات. يفتح القبول على دفعات — وتُوضَّح الرسوم والتواريخ في مكالمة الاستكشاف المجانية، كتابةً، قبل تحصيل أي شيء.</p>
+  <h1 class="rv">ستة عشر طريقا للدخول.</h1>
+  <p class="lead rv">ستة عشر برنامجا مبنية على ممارسة حقيقية، لا على نظريات، وخلف كل منها حزمة مدرب كاملة. يفتح القبول على دفعات — وتُوضَّح الرسوم والتواريخ في مكالمة الاستكشاف المجانية، كتابةً، قبل تحصيل أي شيء.</p>
   <img loading="lazy" decoding="async" class="ph-img rv" src="../aide-programmes.webp" alt="Imran Aslam on stage">
 </div></section>
-<section style="padding-top:26px"><div class="wrap"><div class="atomic rv"><p>برامج AIDE الستة المميزة دورات منظمة بصيغ ثابتة وجلسات مباشرة وتطبيق عملي — القيادة على النموذج النبوي (USWA)، وتغيير العادات، والبيع السلوكي، والذكاء العاطفي للمعلمين، والبيوت القوية، وتصميم حياة الشباب. كل برنامج مبني على ممارسة حقيقية في باكستان والخليج، ويُقاس بتغيّر السلوك لا بالتصفيق.</p></div></div></section>
+<section style="padding-top:26px"><div class="wrap"><div class="atomic rv"><p>برامج AIDE الستة عشر دورات منظمة بصيغ ثابتة وجلسات مباشرة وتطبيق عملي — القيادة على النموذج النبوي، وتغيير العادات، والبيع السلوكي، والذكاء العاطفي للمعلمين، والبيوت القوية، وتصميم حياة الشباب، واتخاذ القرار، والعقل المالي، والقيادة المؤثرة، ومهارات الشباب العاطفية، وتوازن المرأة، ودماغ الطفل للمعلمين، والإعداد للزواج، ومختبر القيادة الجامعي، ودورة مجانية للنساء، ودورة بريد لصفاء الفكر. كل برنامج مبني على ممارسة حقيقية في باكستان والخليج، ويُقاس بتغيّر السلوك لا بالتصفيق.</p></div></div></section>
 <section style="padding-top:22px"><div class="wrap">
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">الرائد · مجموعة</span><h2><a href="programme-pldp.html" style="color:inherit;text-decoration:none">برنامج تطوير القيادة النبوية</a></h2><div class="uname" lang="en">Prophetic Leadership Development Program</div>
+    <span class="fmt">الرائد · مجموعة</span><h2><a href="programme-pldp.html" style="color:inherit;text-decoration:none">برنامج تطوير القيادة النبوية</a></h2><div class="uname" lang="ur">اسوۂ قیادت: قیادت، امانت ہے۔</div>
     <p>قيادة تُبنى على المثال النبوي — إطار «الأُسوة» من القرآن (33:21) — مع توظيف علم نفس القيادة الحديث للشرح فقط، لا ليحل محل الأساس. للمهنيين والمؤسسين وقادة المجتمع ممن يحملون مسؤولية الآخرين.</p><p class="fee-line">45,000 روبية للشخص · الحجز المبكر 36,000</p><ul><li>الأساس — النموذج النبوي في القيادة (القرآن 33:21)</li><li>الإخلاص — النية والأمانة ومحاسبة النفس</li><li>الفهم — قراءة القلوب والسياقات واللحظات</li><li>الحكمة 1 — الشورى كنظام لاتخاذ القرار</li></ul>
   </div><div class="side"><a class="btn magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%28PLDP%29." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="pldp" style="margin-top:10px">أنا مهتم</button></div></div></div>
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">عام · مجموعة عبر الإنترنت</span><h2><a href="programme-habits.html" style="color:inherit;text-decoration:none">هندسة العادات</a></h2><div class="uname" lang="en">Habit Architecture</div>
+    <span class="fmt">عام · مجموعة عبر الإنترنت</span><h2><a href="programme-habits.html" style="color:inherit;text-decoration:none">هندسة العادات</a></h2><div class="uname" lang="ur">عادت کا چراغ: چھوٹی عادت، بڑی روشنی۔</div>
     <p>للطلاب والمعلمين والمهنيين — ولكل من حاول بناء عادة أو تركها فرأى قوة الإرادة تخسر. أربعة أسابيع: عادة واحدة، نظام واحد — لا فلسفة، بل ممارسة يومية.</p><p class="fee-line">12,000 روبية للشخص · الحجز المبكر 9,000</p><ul><li>خريطة العادة — كيف يعمل سلوكك فعليًا (الإشارة، العمل، المكافأة)</li><li>الهوية أولًا، الأهداف ثانيًا — التغيير القائم على الهوية</li><li>هندسة البيئة — تقليل الاحتكاك وزيادته، والمرتكزات (الصلوات الخمس مرتكزًا يوميًا)</li><li>البداية الصغيرة — العادات الصغيرة ونوايا التنفيذ</li></ul>
   </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D8%A7%D8%AA." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="habits" style="margin-top:10px">أنا مهتم</button></div></div></div>
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">للشركات · حضوري</span><h2><a href="programme-sales.html" style="color:inherit;text-decoration:none">التميّز السلوكي في المبيعات</a></h2><div class="uname" lang="en">Behavioural Sales Excellence</div>
+    <span class="fmt">للشركات · حضوري</span><h2><a href="programme-sales.html" style="color:inherit;text-decoration:none">التميّز السلوكي في المبيعات</a></h2><div class="uname" lang="ur">اعتماد کی تجارت: بیچو نہیں، جوڑو۔</div>
     <p>الجميع يعلّم تقنيات البيع؛ هذا البرنامج يعمل على سلوك طرفي الطاولة: عقل المشتري وعادات البائع — مبني على عشرين عامًا من قيادة المبيعات، وبقيادة مشتركة مع عرفان أسلم.</p><ul><li>عقل المشتري — نفسية اتخاذ القرار</li><li>هندسة الثقة — من اللقاء الأول إلى المتابعة</li><li>الإصغاء كأداة — الأسئلة التشخيصية</li><li>الاعتراض = معلومة — تحويل المقاومة إلى بيانات</li></ul>
   </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D9%91%D8%B2%20%D8%A7%D9%84%D8%B3%D9%84%D9%88%D9%83%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D9%84%D9%81%D8%B1%D9%8A%D9%82%D9%86%D8%A7." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="sales" style="margin-top:10px">أنا مهتم</button></div></div></div>
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">للمدارس · حضوري</span><h2><a href="programme-teach.html" style="color:inherit;text-decoration:none">التعليم بقلب</a></h2><div class="uname" lang="en">Teach With Heart</div>
+    <span class="fmt">للمدارس · حضوري</span><h2><a href="programme-teach.html" style="color:inherit;text-decoration:none">التعليم بقلب</a></h2><div class="uname" lang="ur">دل کی تدریس: پہلے دل، پھر درس۔</div>
     <p>الذكاء العاطفي للمعلمين. الأطفال يقرأون المعلم قبل أن يقرأوا المنهج — لذا يبدأ هذا البرنامج من داخل المعلم: المحفزات والإرهاق والوقفة قبل الرد.</p><ul><li>المعلم من الداخل — الدوافع والمحفزات والتعرف إلى الاحتراق</li><li>تنظيم المشاعر — الوقفة والرد في اللحظة الصعبة</li><li>مناخ الصف — نفسية الأمان والانتباه والعلاقة</li><li>الطالب الصعب والوليّ الصعب — إطاران للمحادثة</li></ul>
   </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A8%D9%82%D9%84%D8%A8%20%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%86%D8%A7." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="teach" style="margin-top:10px">أنا مهتم</button></div></div></div>
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">عام · عبر الإنترنت</span><h2><a href="programme-homes.html" style="color:inherit;text-decoration:none">بيوت قوية، قلوب مطمئنة</a></h2><div class="uname" lang="en">Strong Homes, Steady Hearts</div>
+    <span class="fmt">عام · عبر الإنترنت</span><h2><a href="programme-homes.html" style="color:inherit;text-decoration:none">بيوت قوية، قلوب مطمئنة</a></h2><div class="uname" lang="ur">گھر کا چراغ: محبت، ذمہ داری سے۔</div>
     <p>للأزواج والمقبلين على الزواج والوالدين. فلسفة «عيادة الحب» في كل خطوة: لا ظالم ولا مظلوم — البيت يُبنى بالمسؤولية والكرامة والحوار، لا باللوم.</p><p class="fee-line">12,000 روبية للشخص</p><ul><li>فنّ الخطاب — كلام يجمع وعراك يفرّق</li><li>الأدوار والمسؤوليات — التوازن العملي في البيت</li><li>الغضب والصمت والعودة — الإصلاح بعد النزاع</li><li>الأصهار: حدود ومحبة — نظام الأسرة الممتدة</li></ul>
   </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A8%D9%8A%D9%88%D8%AA%20%D9%82%D9%88%D9%8A%D8%A9." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="homes" style="margin-top:10px">أنا مهتم</button></div></div></div>
 <div class="prog rv"><div class="row"><div>
-    <span class="fmt">للشباب · مدارس ومجموعات</span><h2><a href="programme-rise.html" style="color:inherit;text-decoration:none">انهض وكُن: تصميم حياة الشباب</a></h2><div class="uname" lang="en">RISE: Youth Life Design</div>
+    <span class="fmt">للشباب · مدارس ومجموعات</span><h2><a href="programme-rise.html" style="color:inherit;text-decoration:none">انهض وكُن: تصميم حياة الشباب</a></h2><div class="uname" lang="ur">اُڑان کا نقشہ: نوجوان، اپنا راستہ۔</div>
     <p>برنامج AIDE Society الرائد لأعمار 16–25. الشاب لا يحتاج محاضرة أخرى؛ يحتاج خريطة — من هو، وكيف يعمل عقله وهاتفه، ولأي شيءٍ العامُ القادم.</p><p class="fee-line">15,000 روبية للشخص · الحجز المبكر 12,000</p><ul><li>من أنا — الهوية والقيم وضغط الأقران</li><li>العقل والهاتف — حماية الانتباه والانضباط الرقمي</li><li>نظام الدراسة — العادات والملاحظات واستراتيجية الامتحانات</li><li>المشاعر والعلاقات — الضغط والصداقات والحدود</li></ul>
   </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20RISE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="rise" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">7 أيام · عبر الإنترنت</span><h2><a href="programme-faisla-hosh.html" style="color:inherit;text-decoration:none">قرارٌ رشيد: سبعة أيام لحسم قرارك</a></h2><div class="uname" lang="ur">فیصلہِ ہوش: سوچو، پھر چلو۔</div>
+    <p>قرار حقيقي واحد، يُتخذ كما ينبغي في سبعة أيام. تأتي بخيار حي من العمل أو الأسرة، وتخرج بمذكرة قرار مكتوبة تستطيع الدفاع عنها، وبتاريخ لمراجعتها بصدق.</p><ul><li>تدقيق القرار: ما الذي يجب حسمه بالضبط</li><li>الخيارات والمعايير، مكتوبة</li><li>الانحيازات التي تميل بالحكم خفية</li><li>الدليل والمشورة والاستخارة</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%82%D8%B1%D8%A7%D8%B1%20%D8%B1%D8%B4%D9%8A%D8%AF%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="faisla-hosh" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">ورشة ساعتين + تحدي 30 يوما</span><h2><a href="programme-dirham-dinar.html" style="color:inherit;text-decoration:none">درهم ودينار: عقلك المالي</a></h2><div class="uname" lang="ur">درہم و دینار: پیسہ، آئینہ ہے۔</div>
+    <p>ورشة مباشرة من ساعتين عن المعتقدات والعادات التي تدير مالك في صمت، يليها تحدي 30 يوما بدفتر يومي وقواعد بسيطة ومراجعة أسبوعية. صُممت للأسر الباكستانية بلغة واضحة.</p><p class="fee-line">PKR 4,000</p><ul><li>قصتك مع المال: من أين جاءت معتقداتك</li><li>نصوص المال: الجمل التي تكررها</li><li>شخصيتك المالية، مرسومة بصدق</li><li>الدفتر والقواعد والنظام</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%AF%D8%B1%D9%87%D9%85%20%D9%88%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="dirham-dinar" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">6 ساعات · ورشة</span><h2><a href="programme-qiyadat-asar.html" style="color:inherit;text-decoration:none">قيادة الأثر: قيادة تؤثر</a></h2><div class="uname" lang="ur">قیادتِ اثر: اثر، عہدہ نہیں۔</div>
+    <p>ورشة من ست ساعات عن القيادة القائمة على التأثير، مبنية حول قوانين جون ماكسويل الواحد والعشرين ومطبقة على الفرق والفصول والعمل المجتمعي في باكستان، مع بيان مستوى الدليل لكل ادعاء بصدق.</p><ul><li>التأثير قبل المنصب: السقف وقانون التأثير</li><li>الشخصية والتواصل: ثقة تحمل الوزن</li><li>العملية والملاحة: القيادة عبر التغيير</li><li>التمكين والتكاثر: صناعة قادة آخرين</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%B1%D8%B4%D8%A9%20%D9%82%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="qiyadat-asar" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">3 أيام × 3 ساعات · أعمار 12–20</span><h2><a href="programme-jazbat-khel.html" style="color:inherit;text-decoration:none">لعبة المشاعر: مهارات عاطفية للشباب</a></h2><div class="uname" lang="ur">جذبات کا کھیل: دل سمجھو، جیتو۔</div>
+    <p>برنامج من ثلاثة أيام قائم على اللعب، يتعلم فيه الشباب تسمية المشاعر، والتوقف قبل رد الفعل، والإصغاء بتعاطف، وإصلاح الخلاف، بالممارسة لا بالمحاضرات.</p><ul><li>تسمية الطقس الداخلي: مفردات المشاعر</li><li>المحفزات: ما الذي يشعلني</li><li>التوقف: الجسد أولا ثم الكلمات</li><li>الإصغاء والتعاطف في ثنائيات</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%84%D8%B9%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B9%D8%B1%20%D9%84%D9%84%D8%B4%D8%A8%D8%A7%D8%A8%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="jazbat-khel" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">7 جلسات · للنساء فقط</span><h2><a href="programme-meezan.html" style="color:inherit;text-decoration:none">الميزان: توازن للمرأة</a></h2><div class="uname" lang="ur">میزان: توازن، عبادت ہے۔</div>
+    <p>سبع جلسات للنساء عن العناية بالجسد والقلب والبيت دون شعور بالذنب، بقيادة سيدة عمارة زيدي. النوم والغذاء والحركة والحدود والعبادة توازن واحد، لا مطالب متنافسة.</p><ul><li>الجسد أمانة: عناية دون ذنب</li><li>النوم والراحة: الدواء الأول</li><li>غذاء يثبت اليوم</li><li>الحركة في جدول بيت حقيقي</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%20%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="meezan" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">5 ساعات · ورشة معلمين</span><h2><a href="programme-ek-second-waqfa.html" style="color:inherit;text-decoration:none">وقفة ثانية: دماغ الطفل للمعلمين</a></h2><div class="uname" lang="ur">ایک سیکنڈ کا وقفہ: رکو، سمجھو، سکھاؤ۔</div>
+    <p>ورشة من خمس ساعات تعطي المعلمين صورة عملية عن دماغ الطفل والتوتر والتعلم، وفي مركزها مهارة عملية واحدة: وقفة الثانية الواحدة قبل رد الفعل.</p><ul><li>كيف يتعلم دماغ الطفل، بكلمات بسيطة</li><li>التوتر والأمان ومفتاح التعلم</li><li>وقفة الثانية الواحدة، بممارسة</li><li>روتينات تهدئ الفصل</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%B1%D8%B4%D8%A9%20%D9%88%D9%82%D9%81%D8%A9%20%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="ek-second-waqfa" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">يوم واحد · 6 ساعات</span><h2><a href="programme-saat-baatein.html" style="color:inherit;text-decoration:none">سبع محادثات، حياة واحدة: قبل النكاح</a></h2><div class="uname" lang="ur">سات باتیں، ایک زندگی: پہلے بات، پھر ساتھ۔</div>
+    <p>برنامج ليوم واحد قبل الزواج، مبني على سبع محادثات ينبغي لكل زوجين إجراؤها قبل النكاح: التوقعات والمال والأسرة والخلاف والاحترام والأدوار وخطة السنة الأولى.</p><ul><li>التوقعات: الزواج الذي تتخيلانه</li><li>المال: الكسب والإنفاق والادخار والعطاء</li><li>حدود الأسرة بشرف</li><li>الخلاف: الخصام بعدل والإصلاح بسرعة</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B3%D8%A8%D8%B9%20%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA%20%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D9%86%D9%83%D8%A7%D8%AD%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="saat-baatein" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">14 أسبوعا · مقترح جامعي</span><h2><a href="programme-qiyadat-lab.html" style="color:inherit;text-decoration:none">مختبر القيادة: تعلم بالممارسة</a></h2><div class="uname" lang="ur">قیادت کی تجربہ گاہ: سیکھو، کر کے۔</div>
+    <p>مقرر قيادة من 14 أسبوعا بساعات معتمدة، مقترح للجامعات، يتعلم فيه الطلاب القيادة بإدارة مشاريع حقيقية في فرق، بتقييم موزع على المشاركة والمشاريع والعرض.</p><ul><li>قيادة الذات: العادات والقيم والوقت</li><li>قيادة فريق: الأدوار والاجتماعات والقرارات</li><li>الأخلاق والخدمة في القيادة</li><li>المشروع الحي: التخطيط والتنفيذ والمراجعة</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="qiyadat-lab" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">مجاني · تجريبي 4 أسابيع، كامل 12 أسبوعا</span><h2><a href="programme-naseem-akhtar.html" style="color:inherit;text-decoration:none">نسيم أختر: دورة مجانية للنساء</a></h2><div class="uname" lang="ur">نسیمِ اختر: ہوا بھی، روشنی بھی۔</div>
+    <p>دورة مجانية للنساء، تقدم تكريما، عن إدارة البيت بكرامة ونظام ودفء: الوقت والمال والأطفال والعلاقات والكسب باحترام الذات، تُدرَّس بالقصة والممارسة.</p><p class="fee-line">مجاني</p><ul><li>البيت أمانة: نظام بدفء</li><li>الوقت والإيقاع في يوم المرأة</li><li>مال البيت: الادخار والإنفاق والعطاء</li><li>الأطفال: الشخصية قبل الدرجات</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D9%88%D8%B1%D8%A9%20%D9%86%D8%B3%D9%8A%D9%85%20%D8%A3%D8%AE%D8%AA%D8%B1%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="naseem-akhtar" style="margin-top:10px">أنا مهتم</button></div></div></div>
+<div class="prog rv"><div class="row"><div>
+    <span class="fmt">5 أيام · دورة بريد مجانية</span><h2><a href="programme-soch-safai.html" style="color:inherit;text-decoration:none">صفاء الفكر: خمسة أيام لعقل واضح</a></h2><div class="uname" lang="ur">سوچ کی صفائی: پانچ دن، واضح سوچ۔</div>
+    <p>دورة بريد مجانية من خمسة أيام. بريد قصير كل يوم يزيل طبقة من الضجيج الذهني وينتهي بتمرين كتابي صغير، ففي اليوم الخامس يقف قرارك التالي على صفحة نظيفة.</p><p class="fee-line">مجاني</p><ul><li>اليوم 1: سمِّ الضجيج</li><li>اليوم 2: افصل الحقائق عن المخاوف</li><li>اليوم 3: القرار الواحد المهم</li><li>اليوم 4: المعايير، مكتوبة</li></ul>
+  </div><div class="side"><a class="btn ghost magnetic" href="https://wa.me/923309222029?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%21%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85%20%D8%A5%D9%84%D9%89%20%D8%AF%D9%88%D8%B1%D8%A9%20%D8%B5%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%85%D9%86%20AIDE." target="_blank" rel="noopener">اسأل عن هذا البرنامج</a><button class="btn ghost magnetic" type="button" data-interest-open data-programme="soch-safai" style="margin-top:10px">أنا مهتم</button></div></div></div>
 </div></section>
 </main>
 
@@ -1782,9 +1877,9 @@ b.addEventListener('pointerleave',function(){inner.style.setProperty('--ry','0de
     ar: { title: 'أنا مهتم ببرنامج', name: 'اسمك', email: 'البريد الإلكتروني', mobile: 'الجوال / واتساب', namePh: 'اسمك الكامل', emailPh: 'you@example.com', mobilePh: '03xx xxxxxxx', submit: 'أخبرني عند فتحها', sending: 'جارٍ الإرسال...', note: 'سنرسل لك بريدًا إلكترونيًا ورسالة واتساب فور الإعلان عن المواعيد. لا رسائل مزعجة، ولا مشاركة لبياناتك.', okTitle: 'تمت إضافتك إلى القائمة.', ok: 'سنرسل لك بريدًا إلكترونيًا ورسالة واتساب فور الإعلان عن المواعيد.', alreadyTitle: 'أنت مسجل بالفعل.', already: 'أنت مسجل بالفعل في قائمة هذا البرنامج. سنتواصل معك عند الإعلان عن المواعيد.', err: 'حدث خطأ ما. حاول مرة أخرى، أو راسلنا على واتساب.', close: 'إغلاق', badName: 'يرجى إدخال اسمك.', badEmail: 'يرجى إدخال بريد إلكتروني صحيح.', badMobile: 'يرجى إدخال رقم جوال صحيح (10 إلى 15 رقمًا).' }
   };
   var NAMES = {
-    en: { pldp: 'Prophetic Leadership (PLDP)', habits: 'Habit Architecture', sales: 'Behavioural Sales', teach: 'Teach With Heart', homes: 'Strong Homes', rise: 'RISE Youth Life Design' },
-    ur: { pldp: 'قیادت (PLDP)', habits: 'عادت سازی', sales: 'رویہ جاتی فروخت', teach: 'تدریس', homes: 'مضبوط گھر', rise: 'RISE نوجوان' },
-    ar: { pldp: 'القيادة (PLDP)', habits: 'بناء العادات', sales: 'المبيعات السلوكية', teach: 'التدريس', homes: 'بيوت قوية', rise: 'RISE للشباب' }
+    en: { pldp: 'Prophetic Leadership (PLDP)', habits: 'Habit Architecture', sales: 'Behavioural Sales', teach: 'Teach With Heart', homes: 'Strong Homes', rise: 'RISE Youth Life Design', 'faisla-hosh': 'Faisla-e-Hosh', 'dirham-dinar': 'Dirham o Dinar', 'qiyadat-asar': 'Qiyadat-e-Asar', 'jazbat-khel': 'Jazbat ka Khel', meezan: 'Meezan', 'ek-second-waqfa': 'Ek Second ka Waqfa', 'saat-baatein': 'Saat Baatein, Ek Zindagi', 'qiyadat-lab': 'Qiyadat ki Tajurba Gah', 'naseem-akhtar': 'Naseem-e-Akhtar', 'soch-safai': 'Soch ki Safai' },
+    ur: { pldp: 'اسوۂ قیادت', habits: 'عادت کا چراغ', sales: 'اعتماد کی تجارت', teach: 'دل کی تدریس', homes: 'گھر کا چراغ', rise: 'اُڑان کا نقشہ', 'faisla-hosh': 'فیصلہِ ہوش', 'dirham-dinar': 'درہم و دینار', 'qiyadat-asar': 'قیادتِ اثر', 'jazbat-khel': 'جذبات کا کھیل', meezan: 'میزان', 'ek-second-waqfa': 'ایک سیکنڈ کا وقفہ', 'saat-baatein': 'سات باتیں، ایک زندگی', 'qiyadat-lab': 'قیادت کی تجربہ گاہ', 'naseem-akhtar': 'نسیمِ اختر', 'soch-safai': 'سوچ کی صفائی' },
+    ar: { pldp: 'القيادة (PLDP)', habits: 'بناء العادات', sales: 'المبيعات السلوكية', teach: 'التدريس', homes: 'بيوت قوية', rise: 'RISE للشباب', 'faisla-hosh': 'قرار رشيد', 'dirham-dinar': 'درهم ودينار', 'qiyadat-asar': 'قيادة الأثر', 'jazbat-khel': 'لعبة المشاعر', meezan: 'الميزان', 'ek-second-waqfa': 'وقفة ثانية', 'saat-baatein': 'سبع محادثات', 'qiyadat-lab': 'مختبر القيادة', 'naseem-akhtar': 'نسيم أختر', 'soch-safai': 'صفاء الفكر' }
   };
   var T = STR[LANG] || STR.en;
   var NM = NAMES[LANG] || NAMES.en;
@@ -1943,6 +2038,54 @@ b.addEventListener('pointerleave',function(){inner.style.setProperty('--ry','0de
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && overlay && overlay.classList.contains('int-open')) close();
   });
+
+  /* Inline lead forms (owner 2026-12-02): email + phone in place of schedule. */
+  function bindLeadForms() {
+    var forms = document.querySelectorAll('form.lead-form');
+    Array.prototype.forEach.call(forms, function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msg = form.querySelector('.lf-msg');
+        var btn = form.querySelector('.lf-submit');
+        var nameEl = form.querySelector('[name="name"]');
+        var emailEl = form.querySelector('[name="email"]');
+        var mobileEl = form.querySelector('[name="mobile"]');
+        var name = nameEl ? (nameEl.value || '').trim() : '';
+        var email = emailEl ? (emailEl.value || '').trim() : '';
+        var mobile = mobileEl ? (mobileEl.value || '').replace(/[\s\-]/g, '') : '';
+        function show(text, ok) {
+          if (!msg) return;
+          msg.textContent = text;
+          msg.classList.add('lf-show');
+          msg.classList.toggle('lf-ok', !!ok);
+        }
+        if (!name) { show(T.badName, false); if (nameEl) nameEl.focus(); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { show(T.badEmail, false); if (emailEl) emailEl.focus(); return; }
+        if (!/^\+?\d{10,15}$/.test(mobile)) { show(T.badMobile, false); if (mobileEl) mobileEl.focus(); return; }
+        var slug = form.getAttribute('data-programme') || 'pldp';
+        if (!(NAMES[LANG] || NAMES.en)[slug]) slug = 'pldp';
+        if (btn) { btn.disabled = true; btn.textContent = T.sending; }
+        fetch(API + '/api/interest', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ programme: slug, name: name, email: email, mobile: mobile, lang: LANG })
+        }).then(function (r) { return r.json().then(function (j) { return { status: r.status, body: j }; }); }).then(function (res) {
+          if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-label') || T.submit; }
+          if (!res.body || !res.body.ok) {
+            show((res.body && res.body.message) ? res.body.message : T.err, false);
+            return;
+          }
+          show(res.body.already ? T.already : T.ok, true);
+          form.reset();
+        }).catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-label') || T.submit; }
+          show(T.err, false);
+        });
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindLeadForms);
+  else bindLeadForms();
 })();
 </script>
 </body>
